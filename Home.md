@@ -1,1 +1,1 @@
-Welcome to the guides wiki!
+[Linux Command guide](https://github.com/defender-red/guides/wiki/Linux-command-cheatsheet)
