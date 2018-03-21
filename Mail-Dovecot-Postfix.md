@@ -1,3 +1,10 @@
+### DNS setup for defender.red domain
+    A	124.150.50.245                      <- Use ddclient to update as I don't have fixed IP
+    NS	dns1.registrar-servers.com
+    NS	dns2.registrar-servers.com
+    MX	1	mail.defender.red
+    TXT	v=spf1 ip4:124.150.0.0/16 mx ~all   <- ip4 range ensures mail not marked as spam, its address block used by my ISP
+
 ### Location of your mail
 
 `echo $MAIL`
