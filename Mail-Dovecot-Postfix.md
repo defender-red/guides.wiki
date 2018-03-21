@@ -16,3 +16,26 @@ The following file has specific configurations to my site.
     ssl_cert = </etc/letsencrypt/live/defender.red/fullchain.pem
     ssl_key = </etc/letsencrypt/live/defender.red/privkey.pem
 
+### Check that email server is running SSL
+`openssl s_client -connect mail.defender.red:25 -starttls smtp`
+
+When you connect type `EHLO mail.defender.red`
+
+Outputs...
+
+    **EHLO mail.defender.red**
+    250-mail.defender.red
+    250-PIPELINING
+    250-SIZE 10240000
+    250-VRFY
+    250-ETRN
+    250-AUTH PLAIN LOGIN
+    250-ENHANCEDSTATUSCODES
+    250-8BITMIME
+    250 DSN
+
+Note the `250-AUTH PLAIN LOGIN` entry
+
+
+
+
