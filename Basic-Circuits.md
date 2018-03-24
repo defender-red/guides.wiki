@@ -11,3 +11,8 @@ LED's activate when a minimum voltage is applied across it, this varies for colo
     Yellow 2.1V
     Green  2.2V
     White  3.2V
+
+Maximum current 20mA
+
+### Raspberry PI facts
+GPIO Pin 1 3.3V max 50mA
